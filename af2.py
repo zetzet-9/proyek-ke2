@@ -3,7 +3,7 @@ class KalkulatorUangSaku:
     Aplikasi Kalkulator Uang Saku Anak Sekolah SMA
     Membantu mengelola dan menghitung uang saku sehari-hari
     """
-    
+    """Atribut kelas untuk menyimpan data aplikasi"""
     def __init__(self):
         self.nama = ""
         self.uang_saku_harian = 0
